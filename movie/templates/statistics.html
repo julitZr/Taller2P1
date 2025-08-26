@@ -1,0 +1,13 @@
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+{% extends 'base.html' %}
+{% block content %}
+<body>
+    <h3>Movies per year chart</h3>
+    <img src="data:image/png;base64,{{ graphic }}" alt="Movies per year chart">
+    <h3>Movies per genre chart</h3>
+    <img src="data:image/png;base64,{{ graphic_genre }}" alt="Movies per genre chart">
+</body>
+
+{% endblock content %}
